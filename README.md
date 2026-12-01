@@ -94,6 +94,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0041-first-missing-positive](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0133-clone-graph](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0149-max-points-on-a-line](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -465,6 +466,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0133-clone-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Depth-First Search
 |  |
@@ -474,6 +476,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0101-symmetric-tree](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0112-path-sum) |
+| [0133-clone-graph](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0133-clone-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -481,6 +484,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0101-symmetric-tree](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0112-path-sum) |
+| [0133-clone-graph](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0133-clone-graph) |
 ## Newton's Method
 |  |
 | ------- |
