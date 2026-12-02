@@ -108,6 +108,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0350-intersection-of-two-arrays-ii](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0389-find-the-difference) |
+| [0398-random-pick-index](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0398-random-pick-index) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
@@ -221,6 +222,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0231-power-of-two](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0398-random-pick-index](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0398-random-pick-index) |
 | [0509-fibonacci-number](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -526,4 +528,12 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0398-random-pick-index) |
+## Randomized
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
