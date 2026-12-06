@@ -74,6 +74,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [2500-delete-greatest-value-in-each-row](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2553-separate-the-digits-in-an-array](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
@@ -299,6 +300,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0338-counting-bits](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
 |  |
