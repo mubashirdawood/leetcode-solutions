@@ -17,6 +17,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0027-remove-element](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0049-group-anagrams) |
@@ -404,6 +405,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0077-combinations) |
 | [0306-additive-number](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0306-additive-number) |
