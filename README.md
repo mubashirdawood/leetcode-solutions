@@ -20,6 +20,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0039-combination-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
@@ -228,6 +229,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0012-integer-to-roman](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0069-sqrtx) |
@@ -395,6 +397,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
