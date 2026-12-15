@@ -72,6 +72,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -401,6 +402,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0059-spiral-matrix-ii](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Heap (Priority Queue)
@@ -510,6 +512,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0104-maximum-depth-of-binary-tree](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0133-clone-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -518,6 +521,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0104-maximum-depth-of-binary-tree](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0133-clone-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/mubashirdawood/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Newton's Method
 |  |
 | ------- |
