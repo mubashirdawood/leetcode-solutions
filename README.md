@@ -89,6 +89,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [3502-minimum-cost-to-reach-every-position](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3502-minimum-cost-to-reach-every-position) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
@@ -318,6 +319,7 @@ Clean, optimized, and well-commented solutions to LeetCode DSA problems, organiz
 | [0392-is-subsequence](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/mubashirdawood/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/mubashirdawood/leetcode-solutions/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mubashirdawood/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
 |  |
